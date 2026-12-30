@@ -241,7 +241,7 @@ Translated complex client requirements into intuitive wireframes and high-fideli
 </div>
 ​<div align="center">
 <!-- GitHub Stats (Using TokyoNight theme for dark aesthetic) -->
-<a href="https://github.com/akhilrashed">
+<a href="https://github.com/akhil-rashed">
 <img src="https://github-readme-stats.vercel.app/api?username=akhil-rashed&show_icons=true&theme=tokyonight&bg_color=0c0c0e&title_color=ffffff&text_color=a1a1aa&icon_color=818cf8&border_color=27272a&border_radius=16&hide_border=false" width="48%" style="margin-right: 1%;" />
 </a>
 <a href="https://github.com/akhil-rashed">
